@@ -6,6 +6,7 @@ Write a program to solve the following Differential Equation by using Runge – 
 */
 
 
+
 #include<bits/stdc++.h>
 using namespace std;
 
@@ -19,7 +20,7 @@ int main(){
     double xn;
     cin >> xn;
 
-    double interval;
+    int interval;
     cin >> interval;
 
     double h = (xn-x0)/interval;
@@ -37,12 +38,13 @@ int main(){
 
         yn = y0+k;
 
-        cout << fixed << setprecision(6);
-        cout << x0+h << " " << yn << endl;
-
         y0=yn;
         x0=x0+h;
     }
 
+    cout << fixed << setprecision(6);
+    cout << "Value of y at x = " << xn << " is " << yn << endl;
+
     return 0;
 }
+
